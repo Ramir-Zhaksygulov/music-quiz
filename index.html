@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Музыкальный квиз</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Music Ola</h1>
+      <p>Выбери тему и зарегистрируйся!</p>
+    </header>
+
+    <div class="container" id="quizContainer"></div>
+
+    <!-- Форма -->
+    <div class="form-popup" id="formPopup">
+      <div class="form-container">
+        <span
+          class="close-btn"
+          onclick="document.getElementById('formPopup').style.display='none'"
+          >✖</span
+        >
+        <h3 id="formTitle">Регистрация</h3>
+        <input type="text" id="name" placeholder="Ваше имя" required />
+        <input type="tel" id="phone" placeholder="Номер телефона" required />
+        <button onclick="submitForm()">Отправить</button>
+        <div id="successMsg" class="success"></div>
+      </div>
+    </div>
+
+    <!-- Подключение JS -->
+    <script src="index.js"></script>
+  </body>
+</html>

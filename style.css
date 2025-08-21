@@ -1,0 +1,175 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&display=swap");
+
+body {
+  font-family: "Montserrat", sans-serif;
+  margin: 0;
+  background: linear-gradient(135deg, #2a0845, #6441a5);
+  color: #fff;
+}
+
+header {
+  background: url("https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?ixlib=rb-4.0.3&auto=format&fit=crop&w=1500&q=80")
+    center/cover no-repeat;
+  color: rgb(255, 255, 255);
+  padding: 60px 20px;
+  text-align: center;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.7);
+}
+
+h1 {
+  margin: 0;
+  font-size: 3rem;
+  font-weight: 800;
+}
+
+header p {
+  font-size: 1.2rem;
+  margin-top: 10px;
+}
+
+.container {
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 0 20px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+}
+
+.quiz {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.3);
+  backdrop-filter: blur(8px);
+  transition: transform 0.2s ease;
+}
+
+.quiz:hover {
+  transform: translateY(-5px);
+}
+
+.quiz h2 {
+  margin-top: 0;
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+.quiz p {
+  margin: 10px 0;
+  font-size: 1rem;
+}
+
+.quiz button {
+  margin-top: 10px;
+  padding: 12px 20px;
+  background: linear-gradient(135deg, #ff4081, #ff80ab);
+  color: white;
+  font-size: 1rem;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 0 10px rgba(255, 64, 129, 0.6);
+}
+
+.quiz button:hover {
+  background: linear-gradient(135deg, #e91e63, #ff4081);
+  box-shadow: 0 0 20px rgba(255, 64, 129, 0.9);
+}
+
+.quiz-img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 15px;
+}
+
+.form-popup {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.7);
+  justify-content: center;
+  align-items: center;
+}
+
+.form-container {
+  position: relative;
+  background: white;
+  color: #333;
+  padding: 25px;
+  border-radius: 12px;
+  width: 320px;
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.4);
+  animation: fadeIn 0.3s ease;
+}
+
+.form-container h3 {
+  margin-top: 0;
+  text-align: center;
+  color: #4a148c;
+}
+
+.form-container input {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.form-container button {
+  width: 100%;
+  padding: 12px;
+  background: linear-gradient(135deg, #4a148c, #6a1b9a);
+  color: white;
+  font-weight: bold;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 0 10px rgba(106, 27, 154, 0.6);
+}
+
+.form-container button:hover {
+  background: linear-gradient(135deg, #6a1b9a, #8e24aa);
+  box-shadow: 0 0 20px rgba(106, 27, 154, 0.9);
+}
+
+.success {
+  text-align: center;
+  color: #2e7d32;
+  font-weight: bold;
+  margin-top: 15px;
+  animation: fadeIn 0.5s ease;
+}
+
+.close-btn {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  font-size: 20px;
+  cursor: pointer;
+  color: #999;
+}
+
+.close-btn:hover {
+  color: #333;
+}
+
+@keyframes fadeIn {
+  from {
+    transform: scale(0.9);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
